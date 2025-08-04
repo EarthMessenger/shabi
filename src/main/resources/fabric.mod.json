@@ -15,8 +15,11 @@
 	"icon": "assets/shabi/icon.png",
 	"environment": "*",
 	"entrypoints": {
-		"main": [
+		"client": [
 			"xyz.earthmessenger.shabi.Shabi"
+		],
+		"modmenu": [
+			"xyz.earthmessenger.shabi.config.ModMenuIntegration"
 		]
 	},
 	"mixins": [
@@ -26,9 +29,8 @@
 		"fabricloader": ">=0.16.14",
 		"minecraft": "~1.21.5",
 		"java": ">=21",
-		"fabric-api": "*"
+		"fabric-api": "*",
+		"yet_another_config_lib_v3": ">=3.7.1+1.21.5-fabric"
 	},
-	"suggests": {
-		"another-mod": "*"
-	}
+	"accessWidener": "shabi.accesswidener"
 }

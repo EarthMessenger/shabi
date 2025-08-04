@@ -3,7 +3,7 @@
 	"package": "xyz.earthmessenger.shabi.mixin",
 	"compatibilityLevel": "JAVA_21",
 	"mixins": [
-		"ExampleMixin"
+		"onDoAttack"
 	],
 	"injectors": {
 		"defaultRequire": 1
